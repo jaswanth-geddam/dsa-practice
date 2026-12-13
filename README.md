@@ -8,6 +8,7 @@
 | [0042-trapping-rain-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0090-subsets-ii) |
 | [0414-third-maximum-number](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0414-third-maximum-number) |
@@ -25,6 +26,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
 | [0344-reverse-string](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0455-assign-cookies) |
@@ -53,6 +55,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
 | [0389-find-the-difference](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0455-assign-cookies) |
@@ -128,4 +131,12 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0053-maximum-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
