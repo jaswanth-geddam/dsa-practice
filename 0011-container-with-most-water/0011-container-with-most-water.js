@@ -10,7 +10,6 @@ var maxArea = function(height) {
     let max=0
     while(i<j){
         let tempmax=Math.min(height[i],height[j])*(j-i)
-        console.log(tempmax,i,j)
         if(height[i]<height[j]){
             i++
         }
