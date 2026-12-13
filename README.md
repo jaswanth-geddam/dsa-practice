@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0053-maximum-subarray) |
@@ -22,6 +23,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0345-reverse-vowels-of-a-string) |
@@ -45,6 +47,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0561-array-partition) |
 ## Sorting
