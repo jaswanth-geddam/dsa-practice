@@ -3,26 +3,37 @@
  * @return {number}
  */
 var trap = function(height) {
-    var lmax=0
-    var rmax=0
-    var carry=0
-    var i=0;
-    var j=height.length-1
+    let left = 0;
+    let right = height.length - 1;
 
-    while(i<j){
+    let leftMax = 0;
+    let rightMax = 0;
 
-        lmax=Math.max(lmax,height[i])
-        rmax=Math.max(rmax,height[j])
-    //console.log(lmax-height[i],height[j],rmax-height[j],height[i],carry)
-      carry=carry+Math.min(lmax-height[i],height[j])+Math.min(rmax-height[j],height[i])
-        if(height[j]<height[i]){
-            j-- 
-        }
-        else{
-            i++
+    let water = 0;
+
+    while (left < right) {
+
+        if (height[left] < height[right]) {
+
+            if (height[left] >= leftMax) {
+                leftMax = height[left];
+            } else {
+                water += leftMax - height[left];
+            }
+
+            left++;
+
+        } else {
+
+            if (height[right] >= rightMax) {
+                rightMax = height[right];
+            } else {
+                water += rightMax - height[right];
+            }
+
+            right--;
         }
     }
-    console.log(carry)
-    return carry
-    
+
+    return water;
 };
