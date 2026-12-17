@@ -139,4 +139,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jaswanth-geddam/dsa-practice/tree/master/0075-sort-colors) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/jaswanth-geddam/dsa-practice/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
